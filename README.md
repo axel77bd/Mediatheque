@@ -12,12 +12,6 @@ Application console qui informatise la gestion d'une médiathèque : documents, 
 ## Lancer le programme
 Dans Eclipse : clic droit sur `src/main/Main.java` > Run As > Java Application.
 
-En ligne de commande, depuis le dossier du projet :
-```
-javac -d bin src/modele/*.java src/service/*.java src/main/*.java
-java -cp bin main.Main
-```
-
 ## Règles métier
 - Un document emprunté n'est plus disponible jusqu'à son retour.
 - Un adhérent peut avoir au maximum 3 emprunts en cours.
